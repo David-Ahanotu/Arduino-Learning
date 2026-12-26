@@ -3,7 +3,7 @@
 I am learning Arduino and robotics on my own, one project per day.
 
 ## My Sequence
-- [ ] Day 1 - LED
+- [X] Day 1 - LED
 - [ ] Day 2 - Button
 - [ ] Day 3 - Potentiometer
 - [ ] Day 4 - Buzzer
