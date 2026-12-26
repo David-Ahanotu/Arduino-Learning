@@ -1,0 +1,16 @@
+// Day 1 - LED Blink
+// Wiring: Pin 13 -> Resistor -> LED anode (long leg) , LED cathode (short leg) -> GND
+// What I learned: delay() after HIGH controls ON time, delay() after LOW controls OFF time. 
+// 1000 in milliseconds = 1 second.
+// the LED has two leg, the long leg is anode, the short leg is cathode.
+
+void setup() {
+  pinMode(13, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(13, HIGH);
+  delay(1000);
+  digitalWrite(13, LOW);
+  delay(1000);
+}
