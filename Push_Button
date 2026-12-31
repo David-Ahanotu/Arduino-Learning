@@ -1,1 +1,29 @@
+void setup() {
+  pinMode(12, OUTPUT);
+  pinMode(2, INPUT_PULLUP);
+}
 
+void loop() {
+  int buttonState = digitalRead(2);
+
+  if (buttonState == LOW) {
+    digitalWrite(12, HIGH);
+  } else {
+    digitalWrite(13, LOW);
+  }
+
+
+## Challenge I Faced
+
+While working on the push button, I had a problem both in the Wokwi simulator and with the real Arduino.
+
+The push button has 4 legs: L1, L2, R1, and R2. I was connecting to R1 and L1, and it was not working correctly.
+
+I later found out that was wrong. L1 and R1 are already connected inside the button, so the Arduino could not detect when I pressed it.
+
+The correct connection is to use L1 and L2, or R1 and R2 — both pin from the top pairs.
+
+It took me over an hour to figure out this mistake, but I finally sorted it out.
+
+## Lesson Learned
+Not all 4 pins of a push button are separate. Always check which pins are already connected inside before wiring.
