@@ -4,7 +4,7 @@ I am learning Arduino and robotics on my own, one project per day.
 
 ## My Sequence
 - [X] LED
-- [ ] Button
+- [x] Button
 - [ ] Potentiometer
 - [ ] Buzzer
 - [ ] Light Sensor
